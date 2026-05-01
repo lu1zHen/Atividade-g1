@@ -1,0 +1,26 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nome": "Maria Silva",
+      "email": "maria@email.com",
+      "idade": 29,
+      "tipoCliente": "Pessoa Física",
+      "status": "Ativo",
+      "dataNascimento": "1995-08-10",
+      "interesses": ["Newsletter", "Promoções"],
+      "observacoes": "Cliente recorrente"
+    },
+    {
+      "id": 2,
+      "nome": "Empresa XPTO",
+      "email": "contato@xpto.com",
+      "idade": 8,
+      "tipoCliente": "Pessoa Jurídica",
+      "status": "Ativo",
+      "dataNascimento": "2016-03-20",
+      "interesses": ["Suporte"],
+      "observacoes": "Conta empresarial"
+    }
+  ]
+}
